@@ -483,6 +483,7 @@
       "pin_to_pin": "error",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -557,7 +558,7 @@
       "I2C_SCL": "rgb(0, 132, 0)",
       "I2C_SDA": "rgb(0, 132, 0)"
     },
-    "netclass_assignments": null,
+    "netclass_assignments": {},
     "netclass_patterns": [
       {
         "netclass": "USB",
@@ -735,7 +736,7 @@
         "uuid": "7791313b-9c26-4810-8a43-0e3a20909b33"
       }
     ],
-    "used_designators": "TP15-25,R17,J7,#PWR46",
+    "used_designators": "#PWR46,J7,R17,TP15-25",
     "variants": []
   },
   "sheets": [

@@ -3,8 +3,8 @@
 // #include "rv003usb.h"
 
 
-#define PIN_HV_GATE_DRIVE		//PC7
-#define PIN_HV_FEEDBACK		//PC4
+#define PIN_HV_GATE_DRIVE			//PC7
+#define PIN_HV_FEEDBACK				// PC4
 #define ANALOG_HV_FEEDBACK	2		//PC4 Analog 2
 
 #define PIN_SDA			//PC1
